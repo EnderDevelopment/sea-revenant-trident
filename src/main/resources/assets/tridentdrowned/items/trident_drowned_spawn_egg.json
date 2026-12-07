@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tridentdrowned:item/trident_drowned_spawn_egg"
+  }
+}

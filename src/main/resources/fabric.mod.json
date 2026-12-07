@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "tridentdrowned",
+  "version": "1.0.0",
+  "name": "Trident Drowned",
+  "description": "A drowned variant with a trident strapped on its back, wielding a spear.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.tridentdrowned.TridentDrownedMod"
+    ],
+    "client": [
+      "com.example.tridentdrowned.client.TridentDrownedClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
